@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+     <button onclick="contar()" id="bot">CLIQUE</button>
+
+     <button onclick="dimi()" id="dim">DIMINUA</button>
+
+    <script>
+
+        let contador = 0;
+
+        function contar() {
+            contador += 1;
+            document.getElementById("bot").innerText = "Contador: " + contador;
+            console.log(contador);
+        }
+
+        function dimi() {
+            contador -= 1;
+            document.getElementById("dim").innerText = "Contador: " + contador;
+            console.log(contador);
+        }
+
+
+    </script>
+</body>
+</body>
+</html>

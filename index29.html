@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <img id="calopsita" src="img/calopsita.jpg" alt="calopsita cinza de cabeça amarela e bochechas laranjas">
+    <img style="display: none;" id="calo" src="img/calopsita2.jpeg" alt="calopsita amarela vestindo um colete roxo de corações lilás">
+
+    <script>
+          
+           var calopsita =  document.getElementById("calopsita")
+
+           var calo = document.getElementById("calo")
+
+           calopsita.addEventListener('mouseover', function(){
+            calopsita.style = "display: none"
+            calo.style = "display:block"
+           })
+            calopsita.addEventListener('mouseout', function(){
+            calopsita.style = "display: block"
+            calo.style = "display: none"
+           })
+
+    </script>
+</body>
+</html>

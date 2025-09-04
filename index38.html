@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <input id="in" type="number">
+    <p>+</p>
+    <input id="in1" type="number">
+
+    <button onclick="soma()" id="bot">=</button>
+
+    <script>
+
+        function soma() {
+
+            
+        var num = Number(document.getElementById("in").value)
+        var num2 = Number(document.getElementById("in1").value)
+
+            var soma = num + num2
+            alert(soma)
+            
+        }
+    </script>
+
+</body>
+</html>

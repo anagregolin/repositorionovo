@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <input id="input" type="text">
+
+    <script>
+
+        var input = document.getElementById("input")
+
+        input.addEventListener('focus', function() {
+            input.style.backgroundColor = "yellow"
+        })
+
+        input.addEventListener('blur', function() {
+            input.style.backgroundColor = "white"
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div id="d">oi</div>
+
+    <button onclick="cor()" id="b">CLIQUE</button>
+
+    <script>
+
+        function cor() {
+
+            const cores = ['#FF5733', '#33FF57', '#3357FF', '#FF33A8', '#F3FF33', '#33FFF3']
+            const corAleatoria = cores[Math.floor(Math.random() * cores.length)];
+
+            document.getElementById("d").style.backgroundColor = corAleatoria
+            
+        }
+    </script>
+</body>
+</html>

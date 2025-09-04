@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <li id="lista">
+        <ul>arroz</ul>
+        <ul>feijão</ul>
+        <ul>batata</ul>
+    </li>
+
+    <button onclick="alterar()" id="botao">CLIQUE</button>
+    <script>
+      
+      function alterar() {
+
+    document.getElementById("lista").children[0].innerHTML= "bolo"
+    
+    
+}
+</script>
+</body>
+</html>
